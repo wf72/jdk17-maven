@@ -1,4 +1,4 @@
-FROM maven:3-openjdk-17
+FROM maven:3-eclipse-temurin-17-noble
 
 ENV TZ=Europe/Moscow
 RUN apt-get update && \
